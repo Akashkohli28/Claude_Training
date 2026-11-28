@@ -1,0 +1,18 @@
+# Secrets & environment
+.env
+.env.*
+*.key
+
+# Runtime artifacts (may contain derived document text; never commit)
+logs/
+data/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Streamlit local secrets
+.streamlit/secrets.toml

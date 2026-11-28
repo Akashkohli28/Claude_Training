@@ -1,0 +1,16 @@
+streamlit>=1.40
+pydantic>=2.5
+numpy
+requests
+pandas
+tiktoken
+tokenizers
+nltk
+rank-bm25
+faiss-cpu
+chromadb
+qdrant-client
+fastembed
+python-docx
+pypdf
+pytest
