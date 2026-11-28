@@ -1,0 +1,5 @@
+SYNTHETIC SAMPLE GUIDELINE - distractor; for benchmarking only.
+Section 1. SEBI requires the top listed entities to publish a BRSR containing core sustainability indicators.
+Section 2. The Audit Committee shall review the BRSR assurance report before publication.
+Section 3. Failure to publish the BRSR attracts a monetary penalty imposed by SEBI.
+Section 4. Disclosures on greenhouse gas emissions must be reported annually.

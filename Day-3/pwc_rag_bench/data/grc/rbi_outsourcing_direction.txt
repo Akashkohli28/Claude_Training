@@ -1,0 +1,5 @@
+SYNTHETIC SAMPLE DIRECTION - distractor; for benchmarking only.
+Section 1. The Reserve Bank of India requires every Bank to maintain a register of material outsourcing arrangements.
+Section 2. A Bank shall report any outsourcing incident to RBI within 6 hours of detection.
+Section 3. Failure to report an outsourcing incident attracts a supervisory action and a monetary penalty.
+Section 4. Internal Audit shall review outsourcing risk annually and report to the Audit Committee.

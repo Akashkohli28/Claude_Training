@@ -1,0 +1,4 @@
+SYNTHETIC SAMPLE DUE DILIGENCE REPORT - for benchmarking only.
+Clause 1. Due diligence found that Beta Components Pvt Ltd received foreign investment from Delta Capital Ltd that was reported late under FEMA.
+Clause 2. Late reporting under FEMA may attract a compounding penalty, which the Seller must bear under the Indemnity in Clause 2 of the SPA.
+Clause 3. The estimated FEMA exposure is INR 3 crore, which is below the Escrow of INR 10 crore.

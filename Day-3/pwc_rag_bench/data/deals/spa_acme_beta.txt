@@ -1,0 +1,6 @@
+SYNTHETIC SAMPLE SHARE PURCHASE AGREEMENT - for benchmarking only.
+Clause 1. Acme Industries Ltd (the Seller) agrees to sell 100 percent of the shares of Beta Components Pvt Ltd (the Target Company) to Gamma Holdings Ltd (the Buyer) under this Share Purchase Agreement.
+Clause 2. The Seller shall indemnify the Buyer for losses arising from breach of warranties, subject to an indemnity cap of INR 50 crore.
+Clause 3. An Escrow of INR 10 crore shall be retained for 18 months to secure the Indemnity in Clause 2.
+Clause 4. A Material Adverse Change occurring before Closing entitles the Buyer to terminate; MAC means a decline in Target Company EBITDA exceeding 25 percent.
+Clause 5. The transaction is subject to FEMA pricing guidelines and requires a Valuation Report from a registered valuer under the Companies Act 2013.

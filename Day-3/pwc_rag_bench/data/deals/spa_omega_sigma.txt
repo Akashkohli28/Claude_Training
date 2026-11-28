@@ -1,0 +1,5 @@
+SYNTHETIC SAMPLE SHARE PURCHASE AGREEMENT - distractor; for benchmarking only.
+Clause 1. Omega Traders Ltd (the Seller) agrees to sell 60 percent of the shares of Sigma Labs Pvt Ltd (the Target Company) to Kappa Ventures Ltd (the Buyer).
+Clause 2. The Seller shall indemnify the Buyer for tax liabilities, subject to an indemnity cap of INR 20 crore.
+Clause 3. An Escrow of INR 4 crore shall be retained for 12 months.
+Clause 4. A Material Adverse Change means a loss of the top customer representing more than 30 percent of revenue.

@@ -1,0 +1,17 @@
+langchain>=1.0
+langchain-core
+langchain-anthropic
+langgraph>=1.0
+networkx
+chromadb
+rank-bm25
+pypdf
+python-docx
+pandas
+plotly
+streamlit
+# optional, for real BGE embeddings + sub-word token counting (large download):
+# sentence-transformers
+# optional, higher-fidelity PDF parsing:
+# langchain-community unstructured[pdf]
+langchain-openai

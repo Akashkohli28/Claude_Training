@@ -1,0 +1,17 @@
+{'chunks': 12, 'entities': 62, 'relations': 63, 'embedder': 'hashed-1024 (offline fallback)', 'build_ms': 251}
+
+Mean KPIs
+                 RCR  Faithfulness  Latency_ms
+engine                                       
+Graph RAG     1.000         0.352     9164.77
+HyDE RAG      0.767         0.350    16003.98
+Standard RAG  0.967         0.374     9178.89 
+
+RCR by query type
+ engine          Graph RAG  HyDE RAG  Standard RAG
+type                                             
+keyword               1.0     1.000         1.000
+multi_hop             1.0     0.667         0.917
+vocab_mismatch        1.0     0.667         1.000 
+
+Entity-relation resolution: {'alias_accuracy': 1.0, 'link_accuracy': 0.875, 'combined': 0.938}

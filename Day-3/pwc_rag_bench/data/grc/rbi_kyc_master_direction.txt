@@ -1,0 +1,5 @@
+SYNTHETIC SAMPLE MASTER DIRECTION - for benchmarking only; not real regulation.
+Section 1. The Reserve Bank of India issues this Master Direction requiring every regulated Bank to complete Know Your Customer verification before account opening.
+Section 2. A Bank shall file a Suspicious Transaction Report with FIU-IND within 7 days of forming suspicion, as required under PMLA.
+Section 3. Failure to file the Suspicious Transaction Report attracts a monetary penalty under Section 13 of the PMLA, which the Financial Intelligence Unit may impose up to INR 1 lakh per failure.
+Section 4. Customer due diligence must be refreshed every 2 years for high-risk customers and every 8 years for medium-risk customers.

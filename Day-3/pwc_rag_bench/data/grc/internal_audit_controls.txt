@@ -1,0 +1,5 @@
+SYNTHETIC SAMPLE CONTROL FRAMEWORK - for benchmarking only.
+Clause 1. Control C-14 (Transaction Monitoring) is mapped to the Suspicious Transaction Report obligation in Section 2 of the RBI Master Direction.
+Clause 2. Internal Audit shall test Control C-14 quarterly and report exceptions to the Audit Committee.
+Clause 3. ISO 31000 risk treatment requires a named owner and a residual-risk rating for each control, including Control C-14.
+Clause 4. Control C-22 (Customer Onboarding) is mapped to the KYC verification requirement in Section 1 of the RBI Master Direction.

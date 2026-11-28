@@ -1,0 +1,5 @@
+SYNTHETIC SAMPLE NOTICE - distractor; for benchmarking only.
+Rule 1. Small taxpayers below the turnover threshold may opt for the composition scheme and pay tax at a flat rate.
+Rule 2. A composition taxpayer cannot claim input tax credit and cannot issue a tax invoice, and need not generate an e-invoice.
+Rule 3. The GST Council recommended raising the composition threshold with effect from 1 April 2026.
+Rule 4. Wrongful opting for composition attracts a penalty recoverable by the State tax authority.

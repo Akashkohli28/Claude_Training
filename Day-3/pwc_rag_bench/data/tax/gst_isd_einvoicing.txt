@@ -1,0 +1,5 @@
+SYNTHETIC SAMPLE CIRCULAR - for benchmarking only; not real law.
+Rule 1. An Input Service Distributor shall issue an ISD invoice to distribute input tax credit to its branches and must hold a separate GST registration.
+Rule 2. Taxpayers above the notified turnover threshold must generate an e-invoice with an IRN for every B2B invoice; the CBIC clarifies that ISD invoices are exempt from e-invoicing.
+Rule 3. The GST Council recommended mandatory ISD registration for distributing common input service credit with effect from 1 April 2025, a prospective amendment.
+Rule 4. Incorrect distribution of credit by an ISD attracts a penalty and interest recovery, which CBIC may enforce.

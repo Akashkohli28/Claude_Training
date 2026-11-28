@@ -1,0 +1,53 @@
+{
+  "note": "Gold facts are short phrases that must appear in retrieved text (Retrieval Context Recall). Gold links are (head, tail) pairs that must exist as edges in the knowledge graph (Entity-Relation Resolution).",
+  "questions": [
+    {"id": "T1", "area": "Tax & Regulatory Services", "type": "keyword",
+     "q": "What rate applies to Tax Deducted at Source under Section 195?",
+     "facts": ["Schedule A", "Section 195"]},
+    {"id": "T2", "area": "Tax & Regulatory Services", "type": "multi_hop",
+     "q": "If the Tax Authority's withholding requirement is not met by the payer, which penalty provision applies and is the clarification retrospective?",
+     "facts": ["Section 271C", "retrospective clarification"]},
+    {"id": "T3", "area": "Tax & Regulatory Services", "type": "vocab_mismatch",
+     "q": "Are branch credit distributors required to run electronic invoicing?",
+     "facts": ["exempt from e-invoicing", "ISD invoice"]},
+    {"id": "T4", "area": "Tax & Regulatory Services", "type": "multi_hop",
+     "q": "Who enforces the penalty for wrong credit distribution by an ISD, and from when is ISD registration mandatory?",
+     "facts": ["CBIC may enforce", "1 April 2025"]},
+    {"id": "G1", "area": "Risk Advisory & Governance (GRC)", "type": "keyword",
+     "q": "Within how many days must a Bank file a Suspicious Transaction Report with FIU-IND?",
+     "facts": ["within 7 days"]},
+    {"id": "G2", "area": "Risk Advisory & Governance (GRC)", "type": "multi_hop",
+     "q": "Which control covers the obligation whose breach attracts a PMLA penalty, and who does Internal Audit report its exceptions to?",
+     "facts": ["Control C-14", "Audit Committee", "up to INR 1 lakh"]},
+    {"id": "G3", "area": "Risk Advisory & Governance (GRC)", "type": "vocab_mismatch",
+     "q": "How often must customer due diligence be refreshed for risky clients, and which control checks onboarding?",
+     "facts": ["every 2 years", "Control C-22"]},
+    {"id": "D1", "area": "Deal Advisory & Corporate Finance", "type": "keyword",
+     "q": "What is the indemnity cap in the Share Purchase Agreement?",
+     "facts": ["INR 50 crore"]},
+    {"id": "D2", "area": "Deal Advisory & Corporate Finance", "type": "multi_hop",
+     "q": "Is the late FEMA reporting exposure of Beta Components covered by the escrow, and who bears it?",
+     "facts": ["INR 3 crore", "INR 10 crore", "Seller must bear"]},
+    {"id": "D3", "area": "Deal Advisory & Corporate Finance", "type": "vocab_mismatch",
+     "q": "When can the acquirer walk away if the target's earnings collapse before completion?",
+     "facts": ["Material Adverse Change", "25 percent"]}
+  ],
+  "gold_links": [
+    ["CBDT", "Income Tax Act"],
+    ["Tax Deducted at Source", "Section 271C"],
+    ["RBI", "KYC"],
+    ["Control C-14", "Section 2"],
+    ["Internal Audit", "Control C-14"],
+    ["Seller", "Indemnity"],
+    ["MAC", "Buyer"],
+    ["Penalty", "PMLA"]
+  ],
+  "alias_tests": [
+    ["Income Tax Dept", "CBDT"],
+    ["Tax Authority", "CBDT"],
+    ["Reserve Bank of India", "RBI"],
+    ["Purchaser", "Buyer"],
+    ["Material Adverse Effect", "MAC"],
+    ["withholding tax", "Tax Deducted at Source"]
+  ]
+}
