@@ -8,9 +8,9 @@ __pycache__/
 chroma_data/
 *.pkl
 logs/
-graph_vs_hybrid_case_study/data/cache/
-graph_vs_hybrid_case_study/data/uploads/
+_day4_graph_vs_hybrid_case_study/data/cache/
+_day4_graph_vs_hybrid_case_study/data/uploads/
 # large model files
 *.onnx
 *.onnx.json
-healthcare_hybrid_rag/eval/audio/en/
+_day4_healthcare_hybrid_rag/eval/audio/en/
