@@ -1,0 +1,16 @@
+Formulary Guidelines 2025 (FORM-25)
+
+Section 1.1 - Tier Definitions
+Tier 1: generic, no prior authorization. Tier 2: preferred brand or restricted generic, prior authorization may apply. Tier 3: specialty or high-cost, prior authorization always required.
+
+Section 2.1 - Cardiovascular Drugs
+Warfarin: Tier 1. Apixaban: Tier 3, prior authorization PA-21. Lisinopril: Tier 1. Spironolactone: Tier 1. Atorvastatin: Tier 1.
+
+Section 2.2 - Anti-infectives
+Fluconazole: Tier 1. Terbinafine: Tier 2, prior authorization PA-12 for ICD-10 B35.1 with a documented positive KOH examination (CPT 87220). Azithromycin: Tier 1.
+
+Section 2.3 - Diabetes Drugs
+Metformin: Tier 1. HbA1c monitoring uses CPT 83036 and is covered quarterly for ICD-10 E11.9.
+
+Section 3.1 - Exceptions
+A formulary exception request is decided within 72 hours when marked urgent and within 5 business days otherwise.

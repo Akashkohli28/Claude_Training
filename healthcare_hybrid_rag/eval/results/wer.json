@@ -1,0 +1,109 @@
+{
+ "clips": 10,
+ "wer_general": 0.0,
+ "wer_medical": 0.2904545454545454,
+ "recall5_clean": 1.0,
+ "recall5_asr": 1.0,
+ "rows": [
+  {
+   "clip": "c01",
+   "kind": "medical",
+   "ref": "What is the starting dose of metformin 500 milligrams",
+   "hyp": "What is the starting dose of metformin 500 milligrams?",
+   "wer": 0.0,
+   "asr_s": 6.71,
+   "r5_clean": 1.0,
+   "r5_asr": 1.0
+  },
+  {
+   "clip": "c02",
+   "kind": "medical",
+   "ref": "Is lisinopril safe with sacubitril",
+   "hyp": "Is listen-up role safe with Sacubitrel?",
+   "wer": 0.6,
+   "asr_s": 4.67,
+   "r5_clean": 1.0,
+   "r5_asr": 1.0
+  },
+  {
+   "clip": "c03",
+   "kind": "medical",
+   "ref": "What does C P T nine nine two one three cost",
+   "hyp": "What does CPT99213 cost?",
+   "wer": 0.7272727272727273,
+   "asr_s": 4.19,
+   "r5_clean": 1.0,
+   "r5_asr": 1.0
+  },
+  {
+   "clip": "c04",
+   "kind": "medical",
+   "ref": "Does my plan cover type two diabetes services",
+   "hyp": "Does my plan cover type 2 diabetes services?",
+   "wer": 0.125,
+   "asr_s": 4.08,
+   "r5_clean": 1.0,
+   "r5_asr": 1.0
+  },
+  {
+   "clip": "c05",
+   "kind": "medical",
+   "ref": "What are the signs of lactic acidosis",
+   "hyp": "What are the signs of lactic acidosis?",
+   "wer": 0.0,
+   "asr_s": 4.12,
+   "r5_clean": 1.0,
+   "r5_asr": 1.0
+  },
+  {
+   "clip": "c06",
+   "kind": "general",
+   "ref": "How do I reset my patient portal password",
+   "hyp": "How do I reset my patient portal password?",
+   "wer": 0.0,
+   "asr_s": 4.07,
+   "r5_clean": 1.0,
+   "r5_asr": 1.0
+  },
+  {
+   "clip": "c07",
+   "kind": "general",
+   "ref": "What is the late cancellation fee for appointments",
+   "hyp": "What is the late cancellation fee for appointments?",
+   "wer": 0.0,
+   "asr_s": 4.23,
+   "r5_clean": 1.0,
+   "r5_asr": 1.0
+  },
+  {
+   "clip": "c08",
+   "kind": "general",
+   "ref": "When is the clinic open on Saturday",
+   "hyp": "When is the clinic open on Saturday?",
+   "wer": 0.0,
+   "asr_s": 4.08,
+   "r5_clean": 1.0,
+   "r5_asr": 1.0
+  },
+  {
+   "clip": "c09",
+   "kind": "general",
+   "ref": "How can I request my medical records",
+   "hyp": "How can I request my medical records?",
+   "wer": 0.0,
+   "asr_s": 4.0,
+   "r5_clean": 1.0,
+   "r5_asr": 1.0
+  },
+  {
+   "clip": "c10",
+   "kind": "general",
+   "ref": "Can I book a telehealth visit",
+   "hyp": "Can I book a telehealth visit?",
+   "wer": 0.0,
+   "asr_s": 4.03,
+   "r5_clean": 1.0,
+   "r5_asr": 1.0
+  }
+ ]
+}

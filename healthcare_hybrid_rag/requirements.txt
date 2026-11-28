@@ -1,0 +1,14 @@
+chromadb
+rank_bm25
+sentence-transformers
+fastapi
+uvicorn
+openai
+faster-whisper
+jiwer
+docling
+pypdf
+pyyaml
+python-dotenv
+pytest
+nltk

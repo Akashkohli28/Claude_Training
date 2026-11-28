@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Healthcare Support Agent — Hybrid RAG</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <h1>Healthcare Support Agent</h1>
+  <nav role="tablist">
+    <button role="tab" id="tab-chat" aria-selected="true" data-tab="chat">Chat</button>
+    <button role="tab" id="tab-kpi" aria-selected="false" data-tab="kpi">KPI dashboard</button>
+  </nav>
+  <span id="health" class="muted"></span>
+</header>
+<div id="layout">
+  <aside id="params" aria-label="Hyperparameters">
+    <h2>Hyperparameters</h2>
+    <p class="muted small">Query-time sliders apply live to the next question. Index-time values are read-only; edit <code>config.yaml</code> then re-ingest.</p>
+    <div id="query-params"></div>
+    <button id="save-config" class="secondary">Save as defaults</button>
+    <h3>Index-time (read-only)</h3>
+    <div id="index-params"></div>
+    <button id="reingest">Re-ingest</button>
+    <div id="ingest-status" class="muted small" role="status"></div>
+  </aside>
+  <main>
+    <section id="view-chat">
+      <div id="banners"></div>
+      <div id="messages" aria-live="polite"></div>
+      <form id="ask-form">
+        <button type="button" id="mic" title="Voice input (local ASR)" aria-label="Record voice question">🎤</button>
+        <input id="question" autocomplete="off" maxlength="2000" placeholder="Ask about benefits, appointments, medications, billing…" aria-label="Question">
+        <button type="submit" id="send">Ask</button>
+      </form>
+      <p class="muted small">Do not enter personal identifiers; they are scrubbed before leaving this machine, but avoid them anyway. Not medical advice.</p>
+    </section>
+    <section id="view-kpi" hidden>
+      <div id="kpi-root"></div>
+    </section>
+  </main>
+  <aside id="evidence" aria-label="Evidence">
+    <h2>Evidence</h2>
+    <div id="evidence-meta" class="muted small">Ask a question to see retrieved chunks.</div>
+    <div id="evidence-list"></div>
+  </aside>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

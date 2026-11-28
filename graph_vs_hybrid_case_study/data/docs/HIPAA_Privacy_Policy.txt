@@ -1,0 +1,19 @@
+HIPAA and DISHA Privacy and Data Protection Policy (PRIV-05)
+
+Section 1.1 - Minimum Necessary
+Workforce members may access only the minimum amount of Protected Health Information (PHI) needed for their task.
+
+Section 2.1 - Consent and Disclosure
+PHI may be disclosed without patient authorization only for treatment, payment and healthcare operations. All other disclosures, including to employers or marketing, require written patient consent.
+
+Section 2.2 - De-Identification
+Reports shared outside the organisation must remove the 18 HIPAA identifiers including names, full dates of birth, phone numbers, MRNs, SSNs and email addresses.
+
+Section 3.1 - Breach Notification
+A confirmed breach affecting PHI must be notified to affected individuals without unreasonable delay and no later than 60 days after discovery.
+
+Section 4.1 - Audit Logs
+Access logs for systems holding PHI are retained for 6 years. Audit reviews are performed quarterly by the compliance office.
+
+Section 4.2 - AI Assistants
+AI assistants must never output PHI. Any identifiers in a query are redacted before processing.

@@ -1,0 +1,16 @@
+# secrets / environments
+.env
+.venv/
+# caches and generated indexes (rebuild by re-ingesting)
+__pycache__/
+*.pyc
+.pytest_cache/
+chroma_data/
+*.pkl
+logs/
+graph_vs_hybrid_case_study/data/cache/
+graph_vs_hybrid_case_study/data/uploads/
+# large model files
+*.onnx
+*.onnx.json
+healthcare_hybrid_rag/eval/audio/en/

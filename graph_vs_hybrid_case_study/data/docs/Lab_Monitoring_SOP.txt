@@ -1,0 +1,13 @@
+Clinical Laboratory Monitoring SOP (LAB-06)
+
+Section 1.1 - INR Monitoring After Interacting Drugs
+When any antifungal, antibiotic or other interacting drug is started in a patient taking warfarin, INR must be rechecked within 5 days using CPT 85610 and again at 2 weeks.
+
+Section 2.1 - Liver Function
+A hepatic function panel is CPT 80076. It is repeated at 6 weeks during terbinafine therapy.
+
+Section 3.1 - Renal Function
+A basic metabolic panel is CPT 80048. eGFR below 30 contraindicates metformin entirely.
+
+Section 4.1 - Critical Values
+INR above 4.5 is a critical value and must be phoned to the prescriber within 30 minutes.

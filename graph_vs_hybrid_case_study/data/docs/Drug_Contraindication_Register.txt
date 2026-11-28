@@ -1,0 +1,19 @@
+Drug Contraindication Register (DCR-2025)
+
+Section DCR-001 - Sildenafil and Nitrates
+Sildenafil is contraindicated with any nitrate because of severe hypotension. Severity: major.
+
+Section DCR-005 - Simvastatin and Clarithromycin
+Simvastatin must not be combined with clarithromycin because of rhabdomyolysis risk. Severity: major. Use azithromycin instead.
+
+Section DCR-009 - Metformin and Iodinated Contrast
+Metformin must be withheld at the time of an iodinated contrast study and for 48 hours afterwards in patients with eGFR below 45. Restart only after renal function is rechecked (CPT 80048). Severity: major.
+
+Section DCR-012 - Warfarin and NSAIDs
+Warfarin with NSAIDs such as ibuprofen increases gastrointestinal bleeding. Use paracetamol for analgesia. Severity: major.
+
+Section DCR-014 - Lisinopril and Spironolactone
+Lisinopril with spironolactone risks hyperkalaemia. Check potassium within one week. Severity: moderate.
+
+Section DCR-017 - Warfarin and Fluconazole
+Warfarin with fluconazole is contraindicated. Fluconazole inhibits CYP2C9 and can double the INR. If an antifungal is essential, terbinafine is the approved alternative under protocol ID-AF-02. INR must be rechecked within 5 days of any antifungal start. Severity: major.

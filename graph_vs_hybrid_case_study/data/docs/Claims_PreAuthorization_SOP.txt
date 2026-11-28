@@ -1,0 +1,19 @@
+Claims Adjudication and Pre-Authorization SOP (SOP-CL-04)
+
+Section 4.1 - Pre-Authorization Submission
+A prior authorization request must include the ICD-10 diagnosis code, the CPT or drug code, supporting clinical notes and the prescriber NPI.
+
+Section 4.2 - Turnaround Times
+Standard pre-authorization decisions are issued within 5 business days. Urgent requests are issued within 72 hours. Missing documentation stops the clock.
+
+Section 4.3 - PA-12 Documentation
+PA-12 (terbinafine for B35.1) requires a positive KOH examination (CPT 87220) and a documented warfarin or CYP2C9 interaction or a failed topical course.
+
+Section 5.1 - Coding Edits
+Claims with CPT 85610 are paid only with a diagnosis of I48.91, Z79.01 or another approved anticoagulation indication.
+
+Section 6.3 - Out-of-Network Exception
+An out-of-network service is covered at in-network rates only when no in-network provider can deliver the service within 30 days. The exception must be requested before service and decided under Section 4.2 timelines.
+
+Section 7.1 - Denials and Appeals
+Denied claims may be appealed within 60 days of the denial notice. Appeals are decided within 30 days.

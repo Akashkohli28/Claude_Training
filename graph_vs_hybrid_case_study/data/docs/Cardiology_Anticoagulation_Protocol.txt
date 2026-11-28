@@ -1,0 +1,19 @@
+Cardiology Anticoagulation Protocol (CARD-AC-01)
+
+Section 1.1 - Scope
+This protocol governs oral anticoagulation for adults with non-valvular atrial fibrillation (ICD-10 I48.91, unspecified atrial fibrillation). It applies to all inpatient and outpatient cardiology clinics.
+
+Section 2.1 - First-Line Agent
+Warfarin is the first-line anticoagulant for patients with I48.91 and a CHA2DS2-VASc score of 2 or higher. Warfarin is a Formulary Tier 1 drug. Long-term use is documented with ICD-10 Z79.01 (long-term current use of anticoagulants).
+
+Section 2.2 - INR Target
+The target INR range for atrial fibrillation is 2.0 to 3.0. INR is measured with CPT 85610 (prothrombin time). Stable patients are tested every 4 weeks.
+
+Section 3.1 - Interacting Drugs
+Warfarin is metabolised by CYP2C9. Any drug that inhibits CYP2C9 raises the INR and bleeding risk. Prescribers must consult the Drug Contraindication Register (DCR-2025) before adding any antimicrobial, antifungal or NSAID to a patient on warfarin.
+
+Section 3.2 - Alternative Agent
+Apixaban is the alternative when warfarin is unsuitable. Apixaban is Formulary Tier 3 and requires prior authorization PA-21.
+
+Section 4.1 - Escalation
+Patients with INR above 4.5 are escalated to the on-call cardiologist the same day.

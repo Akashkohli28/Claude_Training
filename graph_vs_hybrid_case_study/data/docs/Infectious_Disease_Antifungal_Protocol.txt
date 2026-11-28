@@ -1,0 +1,19 @@
+Infectious Disease Antifungal Protocol (ID-AF-02)
+
+Section 1.1 - Scope
+This protocol covers systemic and topical antifungal therapy for dermatophyte infections including onychomycosis (ICD-10 B35.1, tinea unguium).
+
+Section 2.1 - Diagnosis Before Treatment
+Onychomycosis must be confirmed by a KOH microscopy examination (CPT 87220) before oral therapy is started.
+
+Section 3.1 - Fluconazole
+Fluconazole is a strong CYP2C9 inhibitor. Fluconazole must not be prescribed to patients taking warfarin; see Drug Contraindication Register entry DCR-017. Fluconazole is Formulary Tier 1.
+
+Section 3.2 - Terbinafine
+Terbinafine is the preferred oral agent for onychomycosis in patients on warfarin because it has minimal CYP2C9 inhibition. Terbinafine is Formulary Tier 2 and requires prior authorization PA-12 for B35.1.
+
+Section 3.3 - Liver Safety
+A baseline hepatic function panel (CPT 80076) is required before starting terbinafine. Treatment is stopped if ALT exceeds three times the upper limit of normal.
+
+Section 4.1 - Duration
+Terbinafine 250 mg once daily for 12 weeks for toenail onychomycosis.

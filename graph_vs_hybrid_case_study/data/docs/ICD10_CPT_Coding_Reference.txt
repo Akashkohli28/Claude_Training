@@ -1,0 +1,10 @@
+ICD-10 and CPT Coding Reference (CODE-07)
+
+Section 1.1 - ICD-10 Codes
+I48.91: unspecified atrial fibrillation. B35.1: tinea unguium (onychomycosis). E11.9: type 2 diabetes mellitus without complications. Z79.01: long-term (current) use of anticoagulants. N18.30: chronic kidney disease stage 3 unspecified.
+
+Section 1.2 - CPT Codes
+85610: prothrombin time (INR). 87220: KOH microscopy for fungi. 80076: hepatic function panel. 80048: basic metabolic panel. 83036: hemoglobin A1c. 99213: established patient office visit.
+
+Section 2.1 - Coding Rule
+Always code the most specific diagnosis supported by documentation. Unspecified codes require a documented reason.

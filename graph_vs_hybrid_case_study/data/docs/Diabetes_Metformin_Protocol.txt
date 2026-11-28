@@ -1,0 +1,10 @@
+Diabetes Management Protocol (DM-08)
+
+Section 1.1 - First-Line Therapy
+Metformin is the first-line therapy for adults with type 2 diabetes mellitus (ICD-10 E11.9) when eGFR is 30 or higher.
+
+Section 2.1 - Contrast Studies
+Before an iodinated contrast CT, check eGFR (CPT 80048). If eGFR is below 45 withhold metformin as required by Drug Contraindication Register entry DCR-009.
+
+Section 3.1 - Monitoring
+HbA1c (CPT 83036) every 3 months until at goal, then every 6 months. Target HbA1c is below 7.0 percent.

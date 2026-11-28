@@ -1,0 +1,9 @@
+chunking: {chunk_size_tokens: 400, chunk_overlap_pct: 15, min_chunk_tokens: 25}
+sparse_tokenizer: {lowercase: true, stemmer: porter, keep_negations: true}
+bm25: {k1: 1.5, b: 0.75}
+dense: {embedding_model: BAAI/bge-base-en-v1.5, query_instruction: "Represent this sentence for searching relevant passages: "}
+hnsw: {space: cosine, M: 16, construction_ef: 128, search_ef: 64}
+retrieval: {top_k_dense: 30, top_k_bm25: 30, rrf_k: 60, weight_dense: 1.0, weight_bm25: 1.0}
+rerank: {reranker_model: BAAI/bge-reranker-base, rerank_top_n: 5, min_rerank_score: 0.3, rerank_pool: 10, min_dense_similarity: 0.45}
+asr: {asr_model: small.en, asr_language: en}
+generation: {llm_model: anthropic/claude-haiku-4.5, temperature: 0.0, max_tokens: 600, base_url: "https://openrouter.ai/api/v1"}
